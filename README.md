@@ -1,5 +1,7 @@
 # pnpm-shell-completion
 
+*Deprecation Notice: Since pnpm v12, pnpm has been written in Rust and its built-in completion functionality is fast enough. You should consider it.*
+
 https://user-images.githubusercontent.com/17216317/218267283-ac16f583-506e-473f-9efc-e25095e38504.mp4
 
 or
